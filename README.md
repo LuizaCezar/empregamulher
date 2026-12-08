@@ -1,18 +1,18 @@
-# EmpregaMulher — demonstração para GitHub Pages
+# EmpregaMulher — demonstração interativa
 
-Versão estática gratuita, **pública e demonstrativa**, sem autenticação ou banco de dados. Não é um sistema de atendimento/recrutamento real. Não informe dados pessoais, documentos, credenciais ou informações sensíveis.
+Implementação estática em HTML, CSS e JavaScript baseada no projeto original de design. Compatível com GitHub Pages. A identidade visual e os símbolos/ilustrações foram recuperados do Figma e são servidos localmente em `assets/`.
+
+**Este é um ambiente público de demonstração.** Não informe dados pessoais, documentos, credenciais ou informações sensíveis. Não há autenticação real, banco de dados, serviço de recrutamento real, atendimento, integração OAuth ou envio de e-mails.
+
+## Fluxos de demonstração
+- Entrada/cadastro e seleção de perfil (mulher, empresa, contratante); botões LinkedIn/Google simulam a entrada.
+- Painel responsivo e navegação; modo discreto e saída rápida. A saída não apaga o histórico, downloads ou monitoramento externo.
+- Oportunidades com busca, filtros de periodicidade, salário, distância fictícia, benefícios, ordenação, favoritos, detalhes, alerta local e candidatura protegida de teste.
+- Currículo: revisão de arquivo fictício, importação LinkedIn de exemplo, quatro passos, edição, visibilidade simulada, versão da empresa, impressão/salvar PDF.
+- Rede de apoio: oito categorias, guias informativos, seleções e filtros, encaminhamentos para portais públicos e agendamento de teste. Não são atendimentos reais; confirme disponibilidade e condições com os serviços oficiais.
+- Perfis de contratação, administração, Dev Studio e editor visual, dados fictícios em memória e histórico local da sessão.
 
 ## Publicação
-1. Crie um novo repositório público denominado empregamulher.
-2. Envie index.html, app.js, style.css, neutral.html e .nojekyll para a raiz da branch main (extraia o ZIP antes de enviar).
-3. Settings → Pages → Build and deployment → Source: Deploy from a branch → main → / (root) → Save.
-4. O GitHub exibirá em Pages a URL definitiva, normalmente https://USUARIO.github.io/empregamulher/.
+GitHub Pages: branch `main`, raiz do repositório. Inclua `index.html`, `app.js`, `style.css`, `neutral.html`, `.nojekyll` e a pasta `assets/`, mantendo os caminhos.
 
-## Funcionamento
-- A demonstração roda em HTML, CSS e JavaScript, sem instalação.
-- Os dados ficam exclusivamente em memória enquanto a página estiver aberta. Recarregar limpa dados e configurações. A saída rápida descarta dados da aplicação, sem apagar rastros do navegador.
-- Vagas, perfis, candidaturas, agendamentos e recursos administrativos são fictícios.
-- Importação de currículo utiliza exemplo fictício, sem aceitar arquivos reais.
-- Integrações oficiais, autenticação real e persistência no servidor continuam pendentes.
-- GitHub Pages é hospedagem estática; o servidor Node/SQLite da versão Square Cloud não é executado aqui.
-- Documentação oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+Os dados são temporários e desaparecem ao recarregar. A hospedagem estática não executa um servidor. Integrações reais exigem backend seguro, autenticação e revisão de privacidade.
